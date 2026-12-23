@@ -177,8 +177,6 @@ our @EXPORT_OK = (
     qw( window list_windows chebpoly cos_mult_to_pow cos_pow_to_mult ),
 );
 
-$PDL::onlinedoc->scan(__FILE__) if $PDL::onlinedoc;
-
 =encoding utf8
 
 =head1 NAME
